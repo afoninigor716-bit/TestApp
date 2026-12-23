@@ -137,6 +137,7 @@ fun SignUpScreen(){
 
         }
 
+
         Spacer(modifier = Modifier.height(44.dp))
 
         AppButton(onClick = {})
