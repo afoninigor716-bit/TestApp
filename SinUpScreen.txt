@@ -1,0 +1,6 @@
+BasicTextFieldBlya(
+                header = "User Name",
+                value = state.value.user_name,
+                onValueChange = {vm.User_Nmae(it)},
+                modifier = Modifier.padding(start = 52.dp, end = 60.dp)
+            )
